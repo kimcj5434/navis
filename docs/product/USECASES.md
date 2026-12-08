@@ -14,3 +14,9 @@
 4. 흐름을 살펴보며 부족한 지식이나 가정을 발견한다.
 
 이 단계들은 반드시 순서대로 진행할 필요는 없다. 평소에 지식을 쌓아두었다가 나중에 질문이 생겼을 때 찾아 연결할 수도 있다.
+
+## 백링크
+
+- [.agents/skills/product-discovery/SKILL.md](../../.agents/skills/product-discovery/SKILL.md)
+- [docs/product/FEATURES.md](FEATURES.md)
+- [docs/project-management/PRODUCT_WORKFLOW.md](../project-management/PRODUCT_WORKFLOW.md)

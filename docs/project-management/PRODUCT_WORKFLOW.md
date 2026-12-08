@@ -2,7 +2,7 @@
 
 제품 기획에는 린 스타트업의 Build–Measure–Learn을 적용한다. 이 문서는 그 방법을 프로젝트에 맞게 적용한 작업 방식이며, 사용자 목적을 살펴볼 때는 Jobs to Be Done 관점도 참고한다.
 
-기능을 논의할 때 [GOAL.md](../product/GOAL.md)와 [USECASES.md](../product/USECASES.md)를 기준으로 삼는다. GOAL.md는 사용자 승인 후에만 변경한다.
+기능을 논의할 때 [GOAL.md](../product/GOAL.md)와 [USECASES.md](../product/USECASES.md)를 기준으로 삼는다. [GOAL.md](../product/GOAL.md)는 사용자 승인 후에만 변경한다.
 
 ## 1. 목적과 사례
 
@@ -31,4 +31,8 @@
 
 ## 5. 결정과 기록
 
-실험 결과를 바탕으로 기능을 만들거나 개선할지, 다른 방법을 시험할지, 보류할지 결정한다. 사례, 가정, 실험, 관찰, 배운 점과 다음 결정을 [PRODUCT_DISCOVERY.md](../product/PRODUCT_DISCOVERY.md)에 기록한다. 자신의 사용 경험은 유용한 출발점이지만 다른 사용자의 필요까지 확인해주지는 않는다.
+실험 결과를 바탕으로 기능을 만들거나 개선할지, 다른 방법을 시험할지, 보류할지 결정한다. 미결정 아이디어와 가설은 [제품 아이디어](../product/PRODUCT_IDEAS.md)에, 채택된 기능과 관련 배경은 [기능 명세](../product/FEATURES.md)와 해당 상세 문서에 기록한다. 별도로 보관할 가치가 있는 조사 자료는 주제별로 정리한다. 자신의 사용 경험은 유용한 출발점이지만 다른 사용자의 필요까지 확인해주지는 않는다.
+
+## 백링크
+
+- [.agents/skills/product-discovery/SKILL.md](../../.agents/skills/product-discovery/SKILL.md)

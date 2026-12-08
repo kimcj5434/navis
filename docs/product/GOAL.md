@@ -7,3 +7,9 @@
 ## 변경 원칙
 
 기능을 개발하거나 변경할 때 이 목표를 기준으로 삼는다. 이 문서의 내용은 사용자의 승인을 받은 후에만 변경한다.
+
+## 백링크
+
+- [AGENTS.md](../../AGENTS.md)
+- [.agents/skills/product-discovery/SKILL.md](../../.agents/skills/product-discovery/SKILL.md)
+- [docs/project-management/PRODUCT_WORKFLOW.md](../project-management/PRODUCT_WORKFLOW.md)

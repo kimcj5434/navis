@@ -5,7 +5,7 @@ description: Plan or review product ideas and features for Navis using concrete 
 
 # 제품 탐색과 기능 기획
 
-[GOAL.md](../../../docs/product/GOAL.md)와 [USECASES.md](../../../docs/product/USECASES.md)를 기준으로 기능을 검토한다. 프로젝트의 기획 방법은 [PRODUCT_WORKFLOW.md](../../../docs/project-management/PRODUCT_WORKFLOW.md)를 참고하고, 관련된 기존 탐색 내용이 필요하거나 결과를 기록할 때는 [PRODUCT_DISCOVERY.md](../../../docs/product/PRODUCT_DISCOVERY.md)를 살펴본다.
+[GOAL.md](../../../docs/product/GOAL.md)와 [USECASES.md](../../../docs/product/USECASES.md)를 기준으로 기능을 검토한다. 프로젝트의 기획 방법은 [PRODUCT_WORKFLOW.md](../../../docs/project-management/PRODUCT_WORKFLOW.md)를 참고하고, 기존 아이디어와 기능은 [PRODUCT_IDEAS.md](../../../docs/product/PRODUCT_IDEAS.md)와 [FEATURES.md](../../../docs/product/FEATURES.md)를 살펴본다.
 
 ## 탐색
 
@@ -18,4 +18,4 @@ description: Plan or review product ideas and features for Navis using concrete 
 
 사용자가 이미 제공한 맥락을 활용하고, 결정에 필요한 미지의 정보만 질문한다. 구체적 사례, 관찰, 해석, 가정과 미해결 질문을 구분하고 근거 없는 확신을 피한다. 사용자의 요청에 맞춰 논의, 기획안, 실험 설계 또는 결과 검토를 제공하며, 모든 단계를 형식적으로 강제하지 않는다.
 
-제품 탐색 내용을 기록할 때는 기존 내용을 보존하고 사례, 가정, 실험 및 관찰, 배운 점과 다음 결정을 해당되는 만큼 남긴다.
+제품 탐색 내용을 기록할 때는 미결정 아이디어는 제품 아이디어 문서에, 채택된 기능과 배경은 기능 명세 및 상세 문서에 남긴다. 필요한 조사 자료는 주제별로 보관하고, 사례와 가정, 관찰과 결정을 구분한다.
