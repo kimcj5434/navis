@@ -10,6 +10,7 @@
 
 ## 백링크
 
+- [docs/design/NOTE_WORKSPACE.md](../design/NOTE_WORKSPACE.md)
 - [AGENTS.md](../../AGENTS.md)
 - [.agents/skills/product-discovery/SKILL.md](../../.agents/skills/product-discovery/SKILL.md)
 - [docs/project-management/PRODUCT_WORKFLOW.md](../project-management/PRODUCT_WORKFLOW.md)

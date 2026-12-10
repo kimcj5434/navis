@@ -1,6 +1,6 @@
 # 지식과 출처, 인과관계 기록
 
-서비스 전체 기능과 현재 범위는 [기능 명세](../FEATURES.md)를 참고한다.
+이 문서는 지식 기록, 출처 연결, 인과관계 연결에 공통된 배경과 사례를 관리한다. 서비스 전체 기능과 현재 범위는 [기능 명세](../../FEATURES.md)를 참고한다.
 
 ## 배경
 
@@ -16,8 +16,10 @@ AI 수요 사례에서 “AI 연산 수요 증가”, “GPU와 HBM을 함께 �
 
 - 이 기능이 실제로 관련 지식과 출처를 다시 찾고 관계를 이해하는 데 도움이 되는지는 사용하면서 확인한다.
 
-AI 수요 사례의 다른 근거와 확인하지 못한 부분은 [조사 메모](../research/AI_DEMAND.md)를 참고한다.
+AI 수요 사례의 다른 근거와 확인하지 못한 부분은 [조사 메모](../../research/AI_DEMAND.md)를 참고한다.
 
 ## 백링크
 
-- [docs/product/FEATURES.md](../FEATURES.md)
+- [docs/product/features/knowledge-recording/README.md](../knowledge-recording/README.md)
+- [docs/product/features/source-linking/README.md](../source-linking/README.md)
+- [docs/product/features/causal-links/README.md](../causal-links/README.md)

@@ -11,4 +11,4 @@
 
 ## 백링크
 
-- [docs/product/features/KNOWLEDGE_RECORDING_AND_CONNECTIONS.md](../features/KNOWLEDGE_RECORDING_AND_CONNECTIONS.md)
+- [docs/product/features/shared/KNOWLEDGE_RECORDING_AND_CONNECTIONS.md](../features/shared/KNOWLEDGE_RECORDING_AND_CONNECTIONS.md)
