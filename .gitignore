@@ -1,0 +1,6 @@
+.superpowers
+node_modules/
+dist/
+notes/
+*.tsbuildinfo
+.navis-run/
